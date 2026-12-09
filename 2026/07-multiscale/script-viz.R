@@ -304,13 +304,15 @@ grafico <- p_liga /
     legend.key.height = unit(0.3, "cm")
   )
 
+grafico
+
 # Guardar -----------------------------------------------------------------
 # 1080 x 1350 px, formato vertical 4:5
 ggsave(
   file.path(carpeta, "grafico.png"),
   grafico,
   device = agg_png,
-  width = 8,
+  width = 8.5,
   height = 10,
   dpi = 135,
   bg = fondo
