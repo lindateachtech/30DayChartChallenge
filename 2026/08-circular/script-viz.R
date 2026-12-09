@@ -13,7 +13,7 @@ library(rcartocolor)
 carpeta <- file.path("2026", "08-circular")
 
 # Colores y tipografía ----------------------------------------------------
-fondo <- "#33383D"
+fondo <- "#0E1A2B"
 texto <- "#E6E8EA"
 suave <- "#8D949B"
 rejilla <- "#3A3F44"
@@ -175,7 +175,7 @@ grafico
 # Guardar -----------------------------------------------------------------
 # 1080 x 1350 px, formato vertical 4:5
 ggsave(
-  file.path(carpeta, "grafico.png"),
+  "2026/08-circular/grafico.png",
   grafico,
   device = agg_png,
   width = 8.5,
