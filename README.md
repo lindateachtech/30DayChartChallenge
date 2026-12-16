@@ -6,9 +6,12 @@ El objetivo es trabajar un tipo de gráfico cada día, de los más habituales a 
 
 Cada visualización busca aprovechar lo que ese tipo de gráfico sabe mostrar mejor, con datos comprobados, una paleta apta para daltonismo, tipografía cuidada y un toque propio que la haga memorable.
 
-<a href="2026/01-part-to-whole/"><img src="2026/01-part-to-whole/grafico.png" width="130"/></a> <a href="2026/02-pictogram/"><img src="2026/02-pictogram/grafico.png" width="130"/></a> <a href="2026/03-mosaic/"><img src="2026/03-mosaic/grafico.png" width="130"/></a> <a href="2026/04-slope/"><img src="2026/04-slope/grafico.png" width="130"/></a> <a href="2026/05-experimental/"><img src="2026/05-experimental/grafico.png" width="130"/></a> <a href="2026/06-rsf-data-day/"><img src="2026/06-rsf-data-day/grafico.png" width="130"/></a> 
+<a href="2026/01-part-to-whole/"><img src="2026/01-part-to-whole/grafico.png" width="130"/></a> <a href="2026/02-pictogram/"><img src="2026/02-pictogram/grafico.png" width="130"/></a> <a href="2026/03-mosaic/"><img src="2026/03-mosaic/grafico.png" width="130"/></a> <a href="2026/04-slope/"><img src="2026/04-slope/grafico.png" width="130"/></a> <a href="2026/05-experimental/"><img src="2026/05-experimental/grafico.png" width="130"/></a> <a href="2026/06-rsf-data-day/"><img src="2026/06-rsf-data-day/grafico.png" width="130"/></a>
 
-<a href="2026/07-multiscale/"><img src="2026/07-multiscale/grafico.png" width="130"/></a> <a href="2026/08-circular/"><img src="2026/08-circular/grafico.png" width="130"/></a> <a href="2026/09-wealth/"><img src="2026/09-wealth/grafico.png" width="130"/></a> <a href="2026/10-pop-culture/"><img src="2026/10-pop-culture/grafico.png" width="130"/></a> <a href="2026/11-physical/"><img src="2026/11-physical/grafico.png" width="130"/></a>  <a href="2026/12-flowing-data/"><img src="2026/12-flowing-data/grafico.png" width="130"/></a>
+<a href="2026/07-multiscale/"><img src="2026/07-multiscale/grafico.png" width="130"/></a> <a href="2026/08-circular/"><img src="2026/08-circular/grafico.png" width="130"/></a> <a href="2026/09-wealth/"><img src="2026/09-wealth/grafico.png" width="130"/></a> <a href="2026/10-pop-culture/"><img src="2026/10-pop-culture/grafico.png" width="130"/></a> <a href="2026/11-physical/"><img src="2026/11-physical/grafico.png" width="130"/></a> <a href="2026/12-flowing-data/"><img src="2026/12-flowing-data/grafico.png" width="130"/></a>
+
+<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a>
+
 
 
 ## Estructura
