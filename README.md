@@ -10,7 +10,8 @@ Cada visualización busca aprovechar lo que ese tipo de gráfico sabe mostrar me
 
 <a href="2026/07-multiscale/"><img src="2026/07-multiscale/grafico.png" width="130"/></a> <a href="2026/08-circular/"><img src="2026/08-circular/grafico.png" width="130"/></a> <a href="2026/09-wealth/"><img src="2026/09-wealth/grafico.png" width="130"/></a> <a href="2026/10-pop-culture/"><img src="2026/10-pop-culture/grafico.png" width="130"/></a> <a href="2026/11-physical/"><img src="2026/11-physical/grafico.png" width="130"/></a> <a href="2026/12-flowing-data/"><img src="2026/12-flowing-data/grafico.png" width="130"/></a>
 
-<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a>
+<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a>  <a href="2026/14-trade/"><img src="2026/14-trade/grafico.png" width="130"/></a>
+ 
 
 
 
