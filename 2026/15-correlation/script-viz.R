@@ -112,4 +112,4 @@ grafico
 # Guardar -----------------------------------------------------------------
 # 1080 x 1350 px, formato vertical 4:5
 ggsave(file.path(carpeta, "grafico.png"), grafico, device = agg_png,
-       width = 8, height = 10, dpi = 135, bg = fondo)
+       width = 8.5, height = 10, dpi = 135, bg = fondo)
