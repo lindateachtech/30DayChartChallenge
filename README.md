@@ -4,15 +4,11 @@ Mi participación en el [#30DayChartChallenge](https://github.com/30DayChartChal
 
 El objetivo es trabajar un tipo de gráfico cada día, de los más habituales a los más complejos, con conjuntos de datos sobre temas que todo el mundo reconoce, como el cine, el deporte o la historia.
 
-Cada visualización busca aprovechar lo que ese tipo de gráfico sabe mostrar mejor, con datos comprobados, una paleta apta para daltonismo, tipografía cuidada y un toque propio que la haga memorable.
-
 <a href="2026/01-part-to-whole/"><img src="2026/01-part-to-whole/grafico.png" width="130"/></a> <a href="2026/02-pictogram/"><img src="2026/02-pictogram/grafico.png" width="130"/></a> <a href="2026/03-mosaic/"><img src="2026/03-mosaic/grafico.png" width="130"/></a> <a href="2026/04-slope/"><img src="2026/04-slope/grafico.png" width="130"/></a> <a href="2026/05-experimental/"><img src="2026/05-experimental/grafico.png" width="130"/></a> <a href="2026/06-rsf-data-day/"><img src="2026/06-rsf-data-day/grafico.png" width="130"/></a>
 
 <a href="2026/07-multiscale/"><img src="2026/07-multiscale/grafico.png" width="130"/></a> <a href="2026/08-circular/"><img src="2026/08-circular/grafico.png" width="130"/></a> <a href="2026/09-wealth/"><img src="2026/09-wealth/grafico.png" width="130"/></a> <a href="2026/10-pop-culture/"><img src="2026/10-pop-culture/grafico.png" width="130"/></a> <a href="2026/11-physical/"><img src="2026/11-physical/grafico.png" width="130"/></a> <a href="2026/12-flowing-data/"><img src="2026/12-flowing-data/grafico.png" width="130"/></a>
 
-<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a>  <a href="2026/14-trade/"><img src="2026/14-trade/grafico.png" width="130"/></a>  <a href="2026/15-correlation/"><img src="2026/15-correlation/grafico.png" width="130"/></a>   <a href="2026/16-causation/"><img src="2026/16-causation/grafico.png" width="130"/></a>
- 
-
+<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a> <a href="2026/14-trade/"><img src="2026/14-trade/grafico.png" width="130"/></a> <a href="2026/15-correlation/"><img src="2026/15-correlation/grafico.png" width="130"/></a> <a href="2026/16-causation/"><img src="2026/16-causation/grafico.png" width="130"/></a>
 
 ## Estructura
 
@@ -40,8 +36,6 @@ Las visualizaciones combinan análisis de datos, diseño y programación en R, u
 3.  **Diseño:** definición de la representación gráfica, composición, paleta de colores, tipografía y anotaciones.
 4.  **Implementación:** desarrollo en R con asistencia de Claude para agilizar la programación y explorar soluciones técnicas.
 5.  **Revisión:** validación de datos, ajustes del código y refinamiento visual de la composición final.
-
-La conceptualización, las decisiones analíticas y la dirección creativa son propias. La IA interviene como asistente de programación dentro de un proceso iterativo que superviso y modifico directamente.
 
 ## Reproducir un gráfico
 
