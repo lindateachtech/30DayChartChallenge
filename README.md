@@ -5,7 +5,7 @@ Mi participación en el [#30DayChartChallenge](https://github.com/30DayChartChal
 El objetivo es trabajar un tipo de gráfico cada día, de los más habituales a los más complejos, con conjuntos de datos sobre temas que todo el mundo reconoce, como el cine, el deporte o la historia.
 
 ## Estado
-Edición 2026 en curso: están publicados los días 1 a 16 y faltan del 17 al 30.
+Edición 2026 en curso: están publicados los días 1 a 17 y faltan del 18 al 30.
 
 ## Galería
 
@@ -13,7 +13,7 @@ Edición 2026 en curso: están publicados los días 1 a 16 y faltan del 17 al 30
 
 <a href="2026/07-multiscale/"><img src="2026/07-multiscale/grafico.png" width="130"/></a> <a href="2026/08-circular/"><img src="2026/08-circular/grafico.png" width="130"/></a> <a href="2026/09-wealth/"><img src="2026/09-wealth/grafico.png" width="130"/></a> <a href="2026/10-pop-culture/"><img src="2026/10-pop-culture/grafico.png" width="130"/></a> <a href="2026/11-physical/"><img src="2026/11-physical/grafico.png" width="130"/></a> <a href="2026/12-flowing-data/"><img src="2026/12-flowing-data/grafico.png" width="130"/></a>
 
-<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a> <a href="2026/14-trade/"><img src="2026/14-trade/grafico.png" width="130"/></a> <a href="2026/15-correlation/"><img src="2026/15-correlation/grafico.png" width="130"/></a> <a href="2026/16-causation/"><img src="2026/16-causation/grafico.png" width="130"/></a>
+<a href="2026/13-ecosystems/"><img src="2026/13-ecosystems/grafico.png" width="130"/></a> <a href="2026/14-trade/"><img src="2026/14-trade/grafico.png" width="130"/></a> <a href="2026/15-correlation/"><img src="2026/15-correlation/grafico.png" width="130"/></a> <a href="2026/16-causation/"><img src="2026/16-causation/grafico.png" width="130"/></a>  <a href="2026/17-remake/"><img src="2026/17-remake/grafico.png" width="130"/></a>
 
 ## Estructura
 
